@@ -1,0 +1,42 @@
+# 🔥 Python (Backend)
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.sqlite3
+*.db
+
+# Virtual Environment
+venv/
+env/
+ENV/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Node (Frontend)
+node_modules/
+dist/
+build/
+
+# Vite
+.vite/
+
+# Environment variables
+.env
+
+# Outputs (IMPORTANT)
+outputs/
+
+# Models (optional - if large)
+*.pt
+
+# VS Code
+.vscode/
+
+# Mac
+.DS_Store
